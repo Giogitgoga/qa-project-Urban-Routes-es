@@ -13,10 +13,9 @@ Este proyecto contiene una suite de pruebas automatizadas de extremo a extremo (
 - **Control de Versiones:** Git y GitHub
  
 ## Estructura del Proyecto
-```text
-qa-project-Urban-Routes-es/
-│
-├── data.py         # Variables globales y datos de prueba estáticos.
-├── main.py         # Page Object (UrbanRoutesPage), funciones helper y suite de pruebas (TestUrbanRoutes).
-├── README.md       # Documentación general del proyecto.
-└── .venv/          # Entorno virtual de Python.
+* `data.py` — Datos de prueba, credenciales de configuración, rutas y URL del servidor.
+* `helpers.py` — Funciones auxiliares para interceptar y recuperar el código de confirmación SMS.
+* `pages.py` — Localizadores y métodos de interacción de la interfaz aplicando el patrón Page Object Model (POM).
+* `main.py` — Suite completa de pruebas automatizadas E2E con Pytest.
+
+
